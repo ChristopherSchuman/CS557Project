@@ -1,9 +1,9 @@
 const toggle = document.querySelector("[data-nav-toggle]");
-const sidebar = document.querySelector("[data-sidebar]");
+const nav = document.querySelector("[data-sidebar]");
 
-if (toggle && sidebar) {
+if (toggle && nav) {
   toggle.addEventListener("click", () => {
-    const open = sidebar.classList.toggle("is-open");
+    const open = nav.classList.toggle("is-open");
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
   });
 }

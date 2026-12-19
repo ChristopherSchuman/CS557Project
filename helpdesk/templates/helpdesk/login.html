@@ -6,7 +6,7 @@
 {% block content %}
   <section class="narrow">
     <h1>Log in</h1>
-    <p class="lede">Use a Technician or Help Desk Customer account.</p>
+    <p class="lede">Enter your username and password.</p>
     <form class="stack-form" method="post">
       {% csrf_token %}
       {% include "helpdesk/_fields.html" %}

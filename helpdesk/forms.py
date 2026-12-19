@@ -1,5 +1,4 @@
 from django import forms
-from django.contrib.auth.password_validation import validate_password
 
 from .models import (
     ROLE_CHOICES,
@@ -27,11 +26,6 @@ class RegisterForm(forms.Form):
         if User.objects.filter(email__iexact=email).exists():
             raise forms.ValidationError("That email is already registered.")
         return email
-
-    def clean_password(self):
-        password = self.cleaned_data["password"]
-        validate_password(password)
-        return password
 
     def save(self):
         data = self.cleaned_data

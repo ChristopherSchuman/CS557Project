@@ -6,7 +6,7 @@
 {% block content %}
   <section class="narrow">
     <h1>Open a ticket</h1>
-    <p class="lede">You will be stored as Requester_id. Status starts at Open.</p>
+    <p class="lede">Fill in the problem and submit. New tickets start as Open.</p>
     <form class="stack-form" method="post">
       {% csrf_token %}
       {% include "helpdesk/_fields.html" %}

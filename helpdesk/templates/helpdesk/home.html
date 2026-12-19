@@ -1,13 +1,12 @@
 {% extends "helpdesk/base.html" %}
 
 {% block title %}Help-Desk Hub{% endblock %}
-{% block crumb %}Overview{% endblock %}
+{% block crumb %}Home{% endblock %}
 
 {% block content %}
   <section class="hero">
-    <p class="eyebrow">Ticket management</p>
-    <h1>Report a problem. Track it until it is resolved.</h1>
-    <p class="lede">Help-Desk Hub is where customers open technical tickets and technicians prioritize, assign, and close them.</p>
+    <h1>Help-Desk Hub</h1>
+    <p>This site is for reporting IT problems and tracking the tickets until they are closed. Customers open tickets. Technicians assign them, update the status, and write comments.</p>
     <div class="hero-actions">
       <a class="button" href="{% url 'register' %}">Create an account</a>
       <a class="button button-quiet" href="{% url 'login' %}">Log in</a>
@@ -18,16 +17,16 @@
       <h2>Help Desk Customer</h2>
       <ul>
         <li>Open a ticket for hardware, software, network, access, or printer issues.</li>
-        <li>See the status of every ticket you requested.</li>
-        <li>Comment back and forth with the technician assigned to you.</li>
+        <li>See the status of tickets you opened.</li>
+        <li>Leave comments for the technician working on your ticket.</li>
       </ul>
     </article>
     <article class="panel">
       <h2>Technician</h2>
       <ul>
-        <li>See the full ticket queue.</li>
-        <li>Assign work, change priority, and move status from open to closed.</li>
-        <li>Read simple KPI reports for the queue.</li>
+        <li>See every ticket in the queue.</li>
+        <li>Assign a technician, change priority, and update status.</li>
+        <li>Open the reports page for ticket counts.</li>
       </ul>
     </article>
   </section>

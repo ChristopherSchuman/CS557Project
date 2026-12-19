@@ -7,7 +7,7 @@
   <div class="page-head">
     <div>
       <h1>{% if user.is_technician %}All tickets{% else %}Tickets you opened{% endif %}</h1>
-      <p class="lede">Filter by title, status, priority, or category.</p>
+      <p class="lede">Use the filters below to narrow the list.</p>
     </div>
     <a class="button" href="{% url 'ticket_create' %}">New ticket</a>
   </div>

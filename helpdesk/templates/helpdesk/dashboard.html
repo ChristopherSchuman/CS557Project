@@ -7,7 +7,7 @@
   <div class="page-head">
     <div>
       <h1>{% if user.is_technician %}Queue{% else %}Your tickets{% endif %}</h1>
-      <p class="lede">Signed in as {{ user.username }}, {{ user.role }}.</p>
+      <p class="lede">Logged in as {{ user.username }} ({{ user.role }}).</p>
     </div>
     <a class="button" href="{% url 'ticket_create' %}">New ticket</a>
   </div>
