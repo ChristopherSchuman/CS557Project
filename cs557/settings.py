@@ -9,7 +9,7 @@ https://docs.djangoproject.com/en/6.1/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
-
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -71,18 +71,18 @@ WSGI_APPLICATION = 'cs557.wsgi.application'
 
 
 # Database
-# https://docs.djangoproject.com/en/6.1/ref/settings/#databases
-#
-# Local SQL file so the five proposal tables can be created and used.
-# A MySQL server is not connected.
+# MySQL database configuration for Help-Desk Hub
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'helpdesk_db',
+        'USER': 'helpdesk_user',
+        'PASSWORD': os.environ['HELPDESK_DB_PASSWORD'],
+        'HOST': 'localhost',
+        'PORT': '3306',
         'OPTIONS': {
-            'timeout': 20,
-            'init_command': 'PRAGMA journal_mode=WAL',
+            'charset': 'utf8mb4',
         },
     }
 }
